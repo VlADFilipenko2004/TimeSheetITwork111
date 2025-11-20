@@ -1,0 +1,5 @@
+﻿1;admin;admin123;admin;1;0
+2;user;user123;user;2;0
+3;pm;pm123;admin;3;0
+4;пвпамв;H:;;-1;0
+5;new;H:new;admin;5;0
